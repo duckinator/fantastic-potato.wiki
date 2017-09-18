@@ -1,0 +1,20 @@
+# Hardware
+
+The overall design will be in a typical laptop-ish style &mdash; a bottom half with keyboard and system internals, and a display that folds down on top of it.
+
+My current plan is to just cut power when the lid is closed, but I may decide to make it a bit more advanced than that. Either way, it'll automatically turn on when open and turn off when closed.
+
+## Components
+
+| Component             | Model information                | Where to buy               | Documentation          |
+|-----------------------|----------------------------------|----------------------------|------------------------|
+| Microcontroller       | STM32F103CBT6                    | [Digikey][mc-buy]          |                        |
+| Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]    |
+| LVDS Transmitter      | DS90C385A                        | ???                        | [PDF][lvds-trans-docs] |
+
+[mc-buy]: https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420
+
+[display-buy]: https://www.aliexpress.com/item/original-7-inch-tablet-pc-HJ070NA-13A-M1-A1-for-A500-A100-1024-600-LVDS-lcd/32829514109.html
+[display-docs]: http://www.haoyuelectronics.com/service/A10-A20/DateSheet/LCD/HJ070NA-13A_Pre-SPEC(V02).pdf
+
+[lvds-trans-docs]: http://www.ti.com/lit/ds/symlink/ds90c385a.pdf
