@@ -12,6 +12,12 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 | Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]      |
 | LVDS Transmitter      | DS90C385A                        | [Digikey][lvds-trans-buy]  | [PDF][lvds-trans-docs]   |
 
+Still needed:
+
+* SD card-related components.
+* Keyboard.
+* Case.
+
 ## Design
 
 ...
