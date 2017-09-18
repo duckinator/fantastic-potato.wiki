@@ -8,7 +8,7 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 
 | Component             | Model information                | Where to buy               | Documentation          |
 |-----------------------|----------------------------------|----------------------------|------------------------|
-| Microcontroller       | STM32F103CBT6                    | [Digikey][mc-buy]          |                        |
+| Microcontroller       | STM32F103CBT6                    | [Ali Express][mc-buy]          |                        |
 | Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]    |
 | LVDS Transmitter      | DS90C385A                        | ???                        | [PDF][lvds-trans-docs] |
 
