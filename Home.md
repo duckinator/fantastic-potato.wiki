@@ -6,11 +6,12 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 
 ## Components
 
-| Component             | Model information                | Where to buy               | Documentation          |
-|-----------------------|----------------------------------|----------------------------|------------------------|
-| Microcontroller       | STM32F103CBT6                    | [Ali Express][mc-buy]      |                        |
-| Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]    |
-| LVDS Transmitter      | DS90C385A                        | ???                        | [PDF][lvds-trans-docs] |
+| Component             | Model information                | Where to buy               | Documentation            |
+|-----------------------|----------------------------------|----------------------------|--------------------------|
+| Microcontroller       | STM32F103CBT6                    | [Ali Express][mc-buy]      |                          |
+| Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]      |
+| LVDS Transmitter      | DS90C385A                        | ???                        | [PDF][lvds-trans-docs]   |
+| STM32 Dev Board       | NUCLEO-F429ZI                    | [Digikey][dev-board-buy]   | [st.com][dev-board-docs] |
 
 [mc-buy]: https://www.aliexpress.com/item/STM32-ARM-STM32F103C8T6-Minimum-System-Development-Board-Module/32480027148.html
 
@@ -18,3 +19,6 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 [display-docs]: http://www.haoyuelectronics.com/service/A10-A20/DateSheet/LCD/HJ070NA-13A_Pre-SPEC(V02).pdf
 
 [lvds-trans-docs]: http://www.ti.com/lit/ds/symlink/ds90c385a.pdf
+
+[dev-board-buy]: https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-F429ZI/497-16280-ND/5806777
+[dev-board-docs]: http://www.st.com/en/evaluation-tools/nucleo-f429zi.html
