@@ -1,6 +1,6 @@
 # Hardware
 
-The overall design will be in a typical laptop-ish style &mdash; a bottom half with keyboard and system internals, and a display that folds down on top of it.
+A very shitty laptop.
 
 My current plan is to just cut power when the lid is closed, but I may decide to make it a bit more advanced than that. Either way, it'll automatically turn on when open and turn off when closed.
 
