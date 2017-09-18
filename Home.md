@@ -12,6 +12,19 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 | Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]      |
 | LVDS Transmitter      | DS90C385A                        | [Digikey][lvds-trans-buy]  | [PDF][lvds-trans-docs]   |
 
+## Design
+
+...
+
+
+
+
+
+
+
+
+<!-- component-related links -->
+
 [mc-buy]: https://www.aliexpress.com/item/STM32-ARM-STM32F103C8T6-Minimum-System-Development-Board-Module/32480027148.html
 [mc-docs]: https://media.digikey.com/pdf/Data%20Sheets/ST%20Microelectronics%20PDFS/STM32F103x8,B.pdf
 
