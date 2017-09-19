@@ -9,16 +9,26 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 | Component             | Model information                | Where to buy               | Documentation            |
 |-----------------------|----------------------------------|----------------------------|--------------------------|
 | Microcontroller       | STM32F103RET6                    | [Ali Express][mc-buy]      | [PDF][mc-docs]           |
-| Display               | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]      |
-| LVDS Transmitter      | DS90C385A                        | [Digikey][lvds-trans-buy]  | [PDF][lvds-trans-docs]   |
+| (L) Display           | HJ070NA-13A (7" tablet display)  | [Ali Express][display-buy] | [PDF][display-docs]      |
+| (L) LVDS Transmitter  | DS90C385A                        | [Digikey][lvds-trans-buy]  | [PDF][lvds-trans-docs]   |
 
 Still needed:
 
 * SD card-related components.
-* Keyboard.
+* PS/2 Keyboard.
 * Case.
 
+<small>Table items prefixed with `(L)` are for the laptop variant only. I need to figure out how to organize this better.</small>
+
+## Development Tools and Services
+
+| Tool/Service          | Model information                | Where to buy                 | Documentation            |
+|-----------------------|----------------------------------|------------------------------|--------------------------|
+| Programmer            | ST-Link V2                       | [Ali Express][programmer-buy]| TODO                     |
+
 PCBs from [Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html). 10cm×10cm boards are $5 for 10 boards.
+
+[programmer-buy]: https://www.aliexpress.com/item/FREE-SHIPPING-ST-Link-V2-stlink-mini-STM8STM32-STLINK-simulator-download-programming-With-Cover/1810358353.html
 
 ## Design
 
