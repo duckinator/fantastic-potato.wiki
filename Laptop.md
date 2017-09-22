@@ -52,7 +52,7 @@ PCBs from [Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html). 10cm×10cm 
 [mc-buy]: https://www.aliexpress.com/item/Cortex-M3-STM32F103VCT6-core-board-minimum-system-board-STM32-ARM-development-board/32609092448.html
 [mc-docs]: http://www.st.com/content/ccc/resource/technical/document/datasheet/59/f6/fa/84/20/4e/4c/59/CD00191185.pdf/files/CD00191185.pdf/jcr:content/translations/en.CD00191185.pdf
 
-[display-buy]: https://www.aliexpress.com/item/original-7-inch-tablet-pc-HJ070NA-13A-M1-A1-for-A500-A100-1024-600-LVDS-lcd/32829514109.html
+[display-buy]: https://www.aliexpress.com/item/New-7-inch-AT070TN94-LCD-screen-165MM-100MM-50pin-RGB-interface-5mm-thickness/32812114630.html
 [display-docs]: .
 
 [ribbon-bo]: https://www.aliexpress.com/item/2-pcs-FPC-Connector-6-Position-8-10-12-20-24-30-40-50-60-Pin/32833887271.html
