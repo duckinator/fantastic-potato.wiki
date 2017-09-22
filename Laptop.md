@@ -8,7 +8,7 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 
 | Component             | Model information                | Where to buy               | Documentation            |
 |-----------------------|----------------------------------|----------------------------|--------------------------|
-| Microcontroller       | STM32F103RET6                    | [Ali Express][mc-buy]      | [PDF][mc-docs]           |
+| Microcontroller       | STM32F103VCT6                    | [Ali Express][mc-buy]      | [PDF][mc-docs]           |
 | Display               | AT070TN94 7" RGB LCD Screen      | [Ali Express][display-buy] | TODO                     |
 | Ribbon cable breakout board | 50-pin variant             | [Ali Express][ribbon-bo]   | TODO                     |
 
@@ -46,7 +46,7 @@ PCBs from [Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html). 10cm×10cm 
 
 <!-- component-related links -->
 
-[mc-buy]: https://www.aliexpress.com/item/STM32F103RET6-ARM-STM32-Minimum-System-Development-Board-Module-For-arduino-Minimum-System-Board-STM32F103C8T6-upgrade-version/32783212996.html
+[mc-buy]: https://www.aliexpress.com/item/Cortex-M3-STM32F103VCT6-core-board-minimum-system-board-STM32-ARM-development-board/32609092448.html
 [mc-docs]: http://www.st.com/content/ccc/resource/technical/document/datasheet/59/f6/fa/84/20/4e/4c/59/CD00191185.pdf/files/CD00191185.pdf/jcr:content/translations/en.CD00191185.pdf
 
 [display-buy]: https://www.aliexpress.com/item/original-7-inch-tablet-pc-HJ070NA-13A-M1-A1-for-A500-A100-1024-600-LVDS-lcd/32829514109.html
