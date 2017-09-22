@@ -12,6 +12,7 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 | Display               | AT070TN94 7" RGB LCD Screen      | [Ali Express][display-buy] | TODO                     |
 | Ribbon cable breakout board | 50-pin variant             | [Ali Express][ribbon-bo]   |                          |
 | SD card breakout board|                                  | [Ali Express][sd-bo]       |                          |
+| Display PSU           | Texas Instruments TPS65150       | TODO, probably DigiKey     | [ti.com][display-psu-web]|
 
 Questions:
 
@@ -56,6 +57,8 @@ PCBs from [Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html). 10cm×10cm 
 [display-docs]: .
 
 [ribbon-bo]: https://www.aliexpress.com/item/2-pcs-FPC-Connector-6-Position-8-10-12-20-24-30-40-50-60-Pin/32833887271.html
+
+[display-psu-web]: http://www.ti.com/product/TPS65150
 
 [sd-bo]: https://www.aliexpress.com/item/Free-shipping-Micro-SD-Shield-for-WeMos-D1-mini-TF-card-module/32709649671.html
 
