@@ -20,10 +20,8 @@ Questions:
 Still needed:
 
 * SD card-related components.
-* PS/2 laptop-style keyboard.
+* PS/2 laptop-style keyboard + breakout board for that if it exists. (may be able to use a variant of the one used for the display? idk.)
 * Case.
-
-<small>Table items prefixed with `(L)` are for the laptop variant only. I need to figure out how to organize this better.</small>
 
 ## Development Tools and Services
 
