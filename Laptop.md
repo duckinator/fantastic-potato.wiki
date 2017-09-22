@@ -10,7 +10,7 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 |-----------------------|----------------------------------|----------------------------|--------------------------|
 | Microcontroller       | STM32F103RET6                    | [Ali Express][mc-buy]      | [PDF][mc-docs]           |
 | Display               | AT070TN94 7" RGB LCD Screen      | [Ali Express][display-buy] | TODO                     |
-| Ribbon cable breakout board| ??? how many pins?          | [Ali Express][ribbon-bo]   | TODO                     |
+| Ribbon cable breakout board | 50-pin variant             | [Ali Express][ribbon-bo]   | TODO                     |
 
 
 Questions:
