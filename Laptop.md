@@ -10,8 +10,8 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 |-----------------------|----------------------------------|----------------------------|--------------------------|
 | Microcontroller       | STM32F103VCT6                    | [Ali Express][mc-buy]      | [PDF][mc-docs]           |
 | Display               | AT070TN94 7" RGB LCD Screen      | [Ali Express][display-buy] | TODO                     |
-| Ribbon cable breakout board | 50-pin variant             | [Ali Express][ribbon-bo]   | TODO                     |
-
+| Ribbon cable breakout board | 50-pin variant             | [Ali Express][ribbon-bo]   |                          |
+| SD card breakout board|                                  | [Ali Express][sd-bo]       |                          |
 
 Questions:
 
@@ -19,9 +19,12 @@ Questions:
 
 Still needed:
 
-* SD card-related components.
-* PS/2 laptop-style keyboard + breakout board for that if it exists. (may be able to use a variant of the one used for the display? idk.)
+* PS/2 laptop-style keyboard + breakout board for the connector if it exists. (may be able to use a variant of the one used for the display? idk.)
 * Case.
+
+Notes:
+
+* The microcontroller chosen has a SDIO interface, so no other ICs should be necessary for that.
 
 ## Development Tools and Services
 
@@ -53,6 +56,8 @@ PCBs from [Fusion PCB](https://www.seeedstudio.com/fusion_pcb.html). 10cm×10cm 
 [display-docs]: .
 
 [ribbon-bo]: https://www.aliexpress.com/item/2-pcs-FPC-Connector-6-Position-8-10-12-20-24-30-40-50-60-Pin/32833887271.html
+
+[sd-bo]: https://www.aliexpress.com/item/Free-shipping-Micro-SD-Shield-for-WeMos-D1-mini-TF-card-module/32709649671.html
 
 [dev-board-buy]: https://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-F429ZI/497-16280-ND/5806777
 [dev-board-docs]: http://www.st.com/en/evaluation-tools/nucleo-f429zi.html
