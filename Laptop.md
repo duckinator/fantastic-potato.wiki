@@ -8,7 +8,7 @@ My current plan is to just cut power when the lid is closed, but I may decide to
 
 | Component             | Model information           | Where to buy               | Documentation            |
 |-----------------------|-----------------------------|----------------------------|--------------------------|
-| Microcontroller       | STM32F103VCT6               | [Ali Express][mc-buy]      | [PDF][mc-docs] [st.com][mc-st-com] |
+| Microcontroller       | STM32F103VCT6               | [Ali Express][mc-buy]      | [PDF][mc-docs], [st.com][mc-st-com] |
 | Display               | AT070TN94 7" RGB LCD Screen | [Ali Express][display-buy] | [PDF][display-docs]      |
 | Ribbon cable breakout board | 50-pin variant        | [Ali Express][ribbon-bo]   |                          |
 | SD card breakout board|                             | [Ali Express][sd-bo]       |                          |
